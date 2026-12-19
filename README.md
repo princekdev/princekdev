@@ -27,24 +27,33 @@
   🚀 Full Stack Web Developer (MERN) &nbsp;|&nbsp; 🧠 DSA & Problem Solving &nbsp;|&nbsp; ⚙️ Backend & System Design
 </p>
 
----
-
 ## 👨‍💻 About Me
 
+```javascript
 const princeKumar = {
   role: "Full Stack Web Developer",
-  stack: "MERN (MongoDB, Express, React, Node.js)",
-  currentlyLearning: ["Data Structures & Algorithms", "System Design"],
-  interests: ["Backend APIs", "Scalable Architecture", "Clean Code"],
+  techStack: ["MongoDB", "Express.js", "React.js", "Node.js"],
+  currentlyLearning: ["C++", "Data Structures & Algorithms", "System Design"],
+  interests: [
+    "Backend Development",
+    "RESTful APIs",
+    "Scalable Applications",
+    "Clean Code"
+  ],
+  goal: "Building scalable, real-world web applications",
   funFact: "I debug faster than I sleep 😅"
 };
-🔭 Currently building real-world, industry-grade full stack projects
-🌱 Sharpening my skills in C++ & Data Structures
-⚡ Passionate about Backend, REST APIs & System Design
-🤝 Open to collaboration on open-source & web dev projects
-📫 Reach me at: **princekumar2005itaha@gmail.com**
+```
 
----
+🔭 Building real-world, production-ready full stack applications.
+
+🌱 Strengthening my problem-solving skills through C++ and Data Structures & Algorithms.
+
+⚡ Interested in backend development, RESTful APIs, system design, and scalable architecture.
+
+🤝 Open to collaborating on open-source contributions and exciting web development projects.
+
+📫 **Email:** princekumar2005itaha@gmail.com
 
 ## 🛠️ Tech Stack
 
